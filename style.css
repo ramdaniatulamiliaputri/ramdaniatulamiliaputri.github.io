@@ -24,7 +24,7 @@ body {
 h1 {
   margin: 0 0 12px;
   font-size: 22px;
-  color: #db2777;
+  color: #1b020d;
 }
 
 .intro {
@@ -38,7 +38,7 @@ h2 {
   margin: 20px 0 10px;
   font-size: 15px;
   font-weight: 700;
-  color: #be185d;
+  color: #570a0a;
 }
 
 .minat-list {
@@ -55,7 +55,7 @@ h2 {
 .minat-list li {
   padding: 7px 16px;
   background-color: #ffe4ef;
-  color: #be185d;
+  color: #570a0a;
   border: 1px solid #fbcfe8;
   border-radius: 999px;
   font-size: 12px;
@@ -70,17 +70,17 @@ h2 {
   display: inline-block;
   padding: 6px 14px;
   border-radius: 999px;
-  background-color: #fff0f6;
+  background-color: #170330;
   font-size: 12px;
   font-weight: 600;
-  color: #db2777;
+  color: #570a0a;
   text-decoration: none;
-  border: 1px solid #f9a8d4;
+  border: 1px solid #3b142a;
 }
 
 .link-wrap a:hover {
   background-color: #ffe4ef;
-  color: #9d174d;
+  color: #570a0a;
 }
 
 .foto-profil {
@@ -128,7 +128,7 @@ h2 {
 }
 
 .kontak-form button:hover {
-  background-color: #db2777;
+  background-color: #230110;
 }
 
 footer {
