@@ -1,11 +1,114 @@
-body { background-color: lightgray; }
-h1 { color: darkblue; }
-CSS
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 28px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f5f7;
+  color: #222222;
+}
+
+.card {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 28px 24px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  color: #1d6fd6;
+}
+
+.intro {
+  margin: 0 0 22px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #666666;
+}
+
+h2 {
+  margin: 20px 0 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #222222;
+}
+
+.minat-list {
+  list-style: none;
+  margin: 0 auto 18px;
+  padding: 0;
+  max-width: 360px;
+}
+
+.minat-list li {
+  margin-bottom: 8px;
+  padding: 7px 12px;
+  background-color: #eaf2ff;
+  color: #1d6fd6;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.link-wrap {
+  margin: 0 0 16px;
+}
+
+.link-wrap a {
+  font-size: 12px;
+  color: #1d6fd6;
+  text-decoration: underline;
+}
+
 .foto-profil {
   display: block;
-  margin: 20px auto;
-  width: 4cm;
-  height: 4cm;
+  margin: 12px auto 18px;
+  width: 150px;
+  height: 205px;
   object-fit: cover;
-  border-radius: 10px;
+  border-radius: 8px;
+}
+
+.kontak-form {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  max-width: 340px;
+  margin: 10px auto 20px;
+}
+
+.kontak-form input {
+  flex: 1;
+  padding: 7px 10px;
+  font-size: 12px;
+  border: 1px solid #d5d9df;
+  border-radius: 4px;
+}
+
+.kontak-form button {
+  padding: 7px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #1976d2;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.kontak-form button:hover {
+  background-color: #125aa3;
+}
+
+footer {
+  margin-top: 14px;
+  font-size: 11px;
+  color: #888888;
 }
