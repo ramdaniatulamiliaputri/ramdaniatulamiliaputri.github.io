@@ -1,3 +1,4 @@
+/* Box Model & Dasar Halaman */
 * {
   box-sizing: border-box;
 }
@@ -6,109 +7,195 @@ body {
   margin: 0;
   padding: 28px 16px;
   font-family: Arial, Helvetica, sans-serif;
-  background-color: #f4f5f7;
-  color: #222222;
+  background-color: #dbeafe;
+  color: #1f2937;
+  line-height: 1.6;
 }
 
+/* Kartu Utama (.card) */
 .card {
-  max-width: 480px;
+  max-width: 500px;
   margin: 0 auto;
-  padding: 28px 24px;
+  padding: 28px 22px;
   background-color: #ffffff;
-  border-radius: 12px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
   text-align: center;
 }
 
 h1 {
-  margin: 0 0 12px;
-  font-size: 22px;
-  color: #1d6fd6;
+  margin: 0 0 10px;
+  font-size: 24px;
+  color: #111827;
 }
 
 .intro {
   margin: 0 0 22px;
-  font-size: 13px;
-  line-height: 1.6;
-  color: #666666;
+  font-size: 14px;
+  color: #374151;
 }
 
 h2 {
-  margin: 20px 0 10px;
-  font-size: 15px;
-  font-weight: 700;
-  color: #222222;
+  margin: 24px 0 12px;
+  font-size: 18px;
+  color: #111827;
 }
 
+/* Daftar Minat (.minat-list) */
 .minat-list {
   list-style: none;
-  margin: 0 auto 18px;
   padding: 0;
-  max-width: 360px;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
 }
 
-.minat-list li {
-  margin-bottom: 8px;
-  padding: 7px 12px;
-  background-color: #eaf2ff;
-  color: #1d6fd6;
-  border-radius: 4px;
+.minat-item {
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.minat-pemrograman {
+  background-color: #7c3aed;
+}
+
+.minat-teknologi {
+  background-color: #2563eb;
+}
+
+.minat-musik {
+  background-color: #059669;
+}
+
+.minat-fotografi {
+  background-color: #dc2626;
+}
+
+/* Kartu Pratinjau & Link Situs Web Favorit */
+.fav-preview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.preview-box {
+  padding: 10px 8px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.06);
+}
+
+.preview-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: bold;
+  color: #1d4ed8;
+  background-color: #dbeafe;
+  border-radius: 999px;
+}
+
+.preview-title {
+  margin: 6px 0 0;
   font-size: 12px;
-  font-weight: 500;
+  font-weight: bold;
+  color: #1f2937;
 }
 
 .link-wrap {
-  margin: 0 0 16px;
+  margin: 0;
 }
 
 .link-wrap a {
-  font-size: 12px;
-  color: #1d6fd6;
+  color: #1d4ed8;
   text-decoration: underline;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.link-wrap a:hover {
+  color: #1e40af;
+}
+
+/* Foto Profil & Nama (.foto-wrap, .foto-profil, .nama-profil) */
+.foto-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .foto-profil {
   display: block;
-  margin: 12px auto 18px;
-  width: 150px;
-  height: 205px;
+  width: 175px;
+  height: 215px;
   object-fit: cover;
-  border-radius: 8px;
+  padding: 6px;
+  background-color: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 14px;
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.25);
 }
 
+.nama-profil {
+  margin: 12px 0 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: #111827;
+}
+
+/* Form Kontak (.kontak-form) */
 .kontak-form {
   display: flex;
-  justify-content: center;
-  gap: 8px;
-  max-width: 340px;
-  margin: 10px auto 20px;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
 }
 
-.kontak-form input {
-  flex: 1;
-  padding: 7px 10px;
-  font-size: 12px;
-  border: 1px solid #d5d9df;
-  border-radius: 4px;
+.kontak-form input,
+.kontak-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1f2937;
+}
+
+.kontak-form input:focus,
+.kontak-form textarea:focus {
+  outline: none;
+  border-color: #2563eb;
 }
 
 .kontak-form button {
-  padding: 7px 14px;
-  font-size: 12px;
-  font-weight: 600;
+  padding: 11px 18px;
+  font-size: 14px;
+  font-weight: bold;
   color: #ffffff;
-  background-color: #1976d2;
+  background-color: #2563eb;
   border: none;
-  border-radius: 4px;
+  border-radius: 8px;
   cursor: pointer;
 }
 
 .kontak-form button:hover {
-  background-color: #125aa3;
+  background-color: #1d4ed8;
 }
 
+/* Footer */
 footer {
-  margin-top: 14px;
-  font-size: 11px;
-  color: #888888;
+  margin-top: 26px;
+  padding-top: 14px;
+  border-top: 1px solid #e5e7eb;
+  font-size: 12px;
+  color: #6b7280;
 }
