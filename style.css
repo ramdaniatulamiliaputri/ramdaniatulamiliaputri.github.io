@@ -3,9 +3,9 @@ h1 { color: darkblue; }
 CSS
 .foto-profil {
   display: block;
-  margin: 15px auto;
-  width: 165px;
-  height: 220px;
+  margin: 20px auto;
+  width: 4cm;
+  height: 4cm;
   object-fit: cover;
   border-radius: 10px;
 }
