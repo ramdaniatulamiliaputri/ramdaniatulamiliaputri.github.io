@@ -1,28 +1,41 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-  <title>My First Website</title>
-  <link rel="stlesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Situs Web Pertama Saya</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Welcome to My Website</h1>
-  <p>Hello! My name is putri. I am learning web development.</p>
+  <main class="card">
+    <h1>Selamat datang di Situs Web Saya</h1>
+    <p class="intro">
+      Halo! Nama saya Ramdaniatul Amilia Putri.<br>
+      Saya sedang belajar pengembangan web.
+    </p>
 
-  <h2>My Interests</h2>
-  <ul>
-    <li>Programming</li>
-    <li>Technology</li>
-    <li>Music</li>
-  </ul>
+    <h2>Minat Saya</h2>
+    <ul class="minat-list">
+      <li>Pemrograman</li>
+      <li>Teknologi</li>
+      <li>Musik</li>
+    </ul>
 
-  <h2>My Favorite Website</h2>
-  <a href="https://github.com">Visit GitHub</a>
+    <h2>Situs Web Favorit Saya</h2>
+    <p class="link-wrap">
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer">Kunjungi GitHub</a>
+    </p>
 
-  <h2>My Photo</h2>
-  <img src="potoprofilwibsite.jpeg" alt="poto saya" class="My profile photo">
+    <h2>Foto Saya</h2>
+    <img src="potoprofilwibsite.jpeg" alt="Foto Profil" class="foto-profil">
 
-  <h2>Contact Me</h2>
-  <input type="text" placeholder="Your name">
-  <button>Submit</button>
+    <h2>Hubungi Saya</h2>
+    <form class="kontak-form" onsubmit="event.preventDefault(); alert('Pesan terkirim!');">
+      <input type="text" placeholder="Nama Anda" aria-label="Nama Anda" required>
+      <button type="submit">Kirim</button>
+    </form>
+
+    <footer>© 2026 Putri</footer>
+  </main>
 </body>
 </html>
